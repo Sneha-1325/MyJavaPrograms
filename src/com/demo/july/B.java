@@ -16,6 +16,8 @@ public class B {
 	public static void main(String[] args) {
 	System.out.println("main start");
 	System.out.println(z);
+	//System.out.println(x);
+	//System.out.println(y);
 	B b=new B();
 	System.out.println(b.x);
 	System.out.println(b.y);
