@@ -1,5 +1,5 @@
 package com.demo.july;
-
+//Program to print default values of data types
 public class D {
 	boolean aa;
 	byte a;

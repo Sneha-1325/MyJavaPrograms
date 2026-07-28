@@ -1,5 +1,5 @@
 package com.demo.july;
-
+//to check ASCII values of characters
 public class C {
 
 	public C() {
